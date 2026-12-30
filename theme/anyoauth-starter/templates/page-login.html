@@ -1,0 +1,63 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"auth-page","layout":{"type":"default"}} -->
+<main class="wp-block-group auth-page"><!-- wp:group {"className":"auth-card","layout":{"type":"default"}} -->
+<div class="wp-block-group auth-card"><!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Sign in</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1} -->
+<h1 class="wp-block-heading">Welcome back</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"muted"} -->
+<p class="muted">Continue with Google, GitHub or a one-time email code. First sign-in creates your WordPress account automatically through the AnyOAuth Login plugin.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"anyoauth-login-only anyoauth-login-buttons","layout":{"type":"default"}} -->
+<div class="wp-block-group anyoauth-login-only anyoauth-login-buttons"><!-- wp:shortcode -->
+[anyoauth_login provider="google" label="Continue with Google"]
+<!-- /wp:shortcode -->
+
+<!-- wp:shortcode -->
+[anyoauth_login provider="github" label="Continue with GitHub"]
+<!-- /wp:shortcode -->
+
+<!-- wp:shortcode -->
+[anyoauth_login provider="email" label="Continue with email"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:paragraph {"className":"hero-note anyoauth-login-only"} -->
+<p class="hero-note anyoauth-login-only">Prefer a password? Use the <a href="/wp-login.php">standard WordPress login screen</a>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"anyoauth-signed-in-only anyoauth-signed-in-card","layout":{"type":"default"}} -->
+<div class="wp-block-group anyoauth-signed-in-only anyoauth-signed-in-card"><!-- wp:paragraph {"className":"muted"} -->
+<p class="muted">You are already signed in. Head to your dashboard to manage projects and API keys.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"cta-row"} -->
+<div class="wp-block-buttons cta-row"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/dashboard/">Go to your dashboard</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group -->
+
+<!-- wp:buttons {"className":"hero-links"} -->
+<div class="wp-block-buttons hero-links"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com/docs/" target="_blank" rel="noreferrer noopener">AnyOAuth Docs</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com" target="_blank" rel="noreferrer noopener">anyoauth.com</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:paragraph {"className":"hero-note"} -->
+<p class="hero-note">Callback: <code>/wp-admin/admin-post.php?action=anyoauth_callback</code>. Add your client ID and secret in <strong>Settings → AnyOAuth Login</strong>.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

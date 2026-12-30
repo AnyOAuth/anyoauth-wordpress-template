@@ -1,0 +1,197 @@
+<!-- wp:template-part {"slug":"header","tagName":"header"} /-->
+
+<!-- wp:group {"tagName":"main","className":"anyoauth-main","layout":{"type":"default"}} -->
+<main class="wp-block-group anyoauth-main"><!-- wp:group {"tagName":"section","className":"hero","layout":{"type":"default"}} -->
+<section class="wp-block-group hero"><!-- wp:group {"className":"hero-copy","layout":{"type":"default"}} -->
+<div class="wp-block-group hero-copy"><!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">WordPress 6.4+ · Block theme · AnyOAuth</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":1,"className":"hero-title"} -->
+<h1 class="wp-block-heading hero-title">A WordPress block theme with real accounts included.</h1>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"lede"} -->
+<p class="lede">AnyOAuth Starter pairs a <code>theme.json</code> block theme with a companion dashboard plugin. Visitors sign in with Google, GitHub or a one-time email code through AnyOAuth, then manage projects and WordPress Application Password API keys from a protected <code>/dashboard/</code> page.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:group {"className":"anyoauth-login-only anyoauth-login-buttons","layout":{"type":"default"}} -->
+<div class="wp-block-group anyoauth-login-only anyoauth-login-buttons"><!-- wp:shortcode -->
+[anyoauth_login provider="google" label="Continue with Google"]
+<!-- /wp:shortcode -->
+
+<!-- wp:shortcode -->
+[anyoauth_login provider="github" label="Continue with GitHub"]
+<!-- /wp:shortcode -->
+
+<!-- wp:shortcode -->
+[anyoauth_login provider="email" label="Continue with email"]
+<!-- /wp:shortcode --></div>
+<!-- /wp:group -->
+
+<!-- wp:buttons {"className":"hero-cta anyoauth-signed-in-only"} -->
+<div class="wp-block-buttons hero-cta anyoauth-signed-in-only"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/dashboard/">Open your dashboard</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:buttons {"className":"hero-links"} -->
+<div class="wp-block-buttons hero-links"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com/docs/" target="_blank" rel="noreferrer noopener">AnyOAuth Docs</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com" target="_blank" rel="noreferrer noopener">anyoauth.com</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons -->
+
+<!-- wp:paragraph {"className":"hero-note"} -->
+<p class="hero-note">Auth is handled by the AnyOAuth Login plugin. No provider credentials and no password table live in your theme.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"hero-panel","layout":{"type":"default"}} -->
+<div class="wp-block-group hero-panel"><!-- wp:group {"className":"code-card","layout":{"type":"default"}} -->
+<div class="wp-block-group code-card"><!-- wp:paragraph {"className":"code-card-head"} -->
+<p class="code-card-head">What is included</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:code {"className":"code-card-pre"} -->
+<pre class="wp-block-code code-card-pre"><code>wp-content/
+  themes/anyoauth-starter/             # this block theme
+  plugins/anyoauth-login/              # AnyOAuth sign-in
+  plugins/anyoauth-starter-dashboard/  # projects + API keys
+pages/
+  /login/       -> templates/page-login.html
+  /dashboard/   -> templates/page-dashboard.html
+                   [anyoauth_dashboard]
+  /             -> templates/front-page.html</code></pre>
+<!-- /wp:code --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section"><!-- wp:group {"className":"section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group section-head"><!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Why this starter</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">AnyOAuth handles sign-in. WordPress keeps the content.</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"feature-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group feature-grid"><!-- wp:group {"className":"feature-card","layout":{"type":"default"}} -->
+<div class="wp-block-group feature-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">AnyOAuth sign-in</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The AnyOAuth Login plugin adds Google, GitHub and passwordless email buttons, PKCE state handling, the OAuth callback and the WordPress auth cookie. No provider secrets in the theme.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"feature-card","layout":{"type":"default"}} -->
+<div class="wp-block-group feature-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">A working dashboard</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p>The companion plugin renders <code>[anyoauth_dashboard]</code> and the <code>anyoauth/dashboard</code> block: profile card, stats, per-user projects (a private custom post type) and WordPress Application Password API keys with one-time reveal.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"feature-card","layout":{"type":"default"}} -->
+<div class="wp-block-group feature-card"><!-- wp:heading {"level":3} -->
+<h3 class="wp-block-heading">Block theme, zero build step</h3>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph -->
+<p><code>theme.json</code> tokens, block templates, template parts and three wave background images. Edit everything in the Site Editor; no Node, Composer or bundler required.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section section-docs","layout":{"type":"default"}} -->
+<section class="wp-block-group section section-docs"><!-- wp:group {"className":"section-head","layout":{"type":"default"}} -->
+<div class="wp-block-group section-head"><!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Documentation</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Start here</h2>
+<!-- /wp:heading --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"doc-grid","layout":{"type":"default"}} -->
+<div class="wp-block-group doc-grid"><!-- wp:group {"className":"doc-card","layout":{"type":"default"}} -->
+<div class="wp-block-group doc-card"><!-- wp:paragraph {"className":"doc-card-title"} -->
+<p class="doc-card-title"><a href="https://anyoauth.com/docs/" target="_blank" rel="noreferrer">AnyOAuth documentation</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"doc-card-desc"} -->
+<p class="doc-card-desc">Concepts, SDKs and guides for every framework and platform.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"doc-card","layout":{"type":"default"}} -->
+<div class="wp-block-group doc-card"><!-- wp:paragraph {"className":"doc-card-title"} -->
+<p class="doc-card-title"><a href="https://anyoauth.com/docs/integrations/wordpress/" target="_blank" rel="noreferrer">WordPress integration guide</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"doc-card-desc"} -->
+<p class="doc-card-desc">Install AnyOAuth Login, register the callback URL and save your client ID and secret.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group -->
+
+<!-- wp:group {"className":"doc-card","layout":{"type":"default"}} -->
+<div class="wp-block-group doc-card"><!-- wp:paragraph {"className":"doc-card-title"} -->
+<p class="doc-card-title"><a href="https://app.anyoauth.com" target="_blank" rel="noreferrer">Create an AnyOAuth project</a></p>
+<!-- /wp:paragraph -->
+
+<!-- wp:paragraph {"className":"doc-card-desc"} -->
+<p class="doc-card-desc">Get a project client ID and secret for your site&rsquo;s callback URL.</p>
+<!-- /wp:paragraph --></div>
+<!-- /wp:group --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group -->
+
+<!-- wp:group {"tagName":"section","className":"section","layout":{"type":"default"}} -->
+<section class="wp-block-group section"><!-- wp:group {"className":"cta-panel","layout":{"type":"default"}} -->
+<div class="wp-block-group cta-panel"><!-- wp:paragraph {"className":"eyebrow"} -->
+<p class="eyebrow">Dashboard</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:heading {"level":2} -->
+<h2 class="wp-block-heading">Open your dashboard</h2>
+<!-- /wp:heading -->
+
+<!-- wp:paragraph {"className":"lede"} -->
+<p class="lede">Sign in once and your projects, API keys and site members are one click away at <code>/dashboard/</code>.</p>
+<!-- /wp:paragraph -->
+
+<!-- wp:buttons {"className":"cta-row"} -->
+<div class="wp-block-buttons cta-row"><!-- wp:button -->
+<div class="wp-block-button"><a class="wp-block-button__link wp-element-button" href="/dashboard/">Go to dashboard</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="/login/">Sign in</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com" target="_blank" rel="noreferrer noopener">anyoauth.com</a></div>
+<!-- /wp:button -->
+
+<!-- wp:button {"className":"is-style-outline"} -->
+<div class="wp-block-button is-style-outline"><a class="wp-block-button__link wp-element-button" href="https://anyoauth.com/docs/" target="_blank" rel="noreferrer noopener">Docs</a></div>
+<!-- /wp:button --></div>
+<!-- /wp:buttons --></div>
+<!-- /wp:group --></section>
+<!-- /wp:group --></main>
+<!-- /wp:group -->
+
+<!-- wp:template-part {"slug":"footer","tagName":"footer"} /-->

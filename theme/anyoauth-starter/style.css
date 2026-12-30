@@ -1,0 +1,20 @@
+/*
+Theme Name: AnyOAuth Starter
+Theme URI: https://anyoauth.com/docs/integrations/wordpress-template/
+Author: AnyOAuth
+Author URI: https://anyoauth.com
+Description: A WordPress block theme starter with AnyOAuth sign-in, a member dashboard, projects and API keys. Pairs with the AnyOAuth Login and AnyOAuth Starter Dashboard plugins.
+Version: 0.1.0
+Requires at least: 6.4
+Tested up to: 6.7
+Requires PHP: 8.0
+License: MIT
+License URI: https://opensource.org/license/mit
+Text Domain: anyoauth-starter
+Tags: block-themes, full-site-editing, one-column, custom-colors, custom-menu, featured-images, translation-ready
+*/
+
+/*
+ * Styles live in assets/css/site.css (enqueued by functions.php) and the
+ * design tokens live in theme.json. This file only carries the theme header.
+ */
