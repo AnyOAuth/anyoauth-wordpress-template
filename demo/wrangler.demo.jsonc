@@ -1,0 +1,11 @@
+{
+  "name": "anyoauth-wordpress-demo-proxy",
+  "main": "cloudflare-proxy.mjs",
+  "compatibility_date": "2026-12-01",
+  "routes": [
+    { "pattern": "wordpress-demo.anyoauth.com", "custom_domain": true }
+  ],
+  "vars": {
+    "ORIGIN": "https://wordpress.46.225.156.49.sslip.io"
+  }
+}

@@ -55,7 +55,7 @@ foreach ( array( 'project_create', 'project_delete', 'key_create', 'key_delete' 
 
 ao_test_contains( $main, "wp_enqueue_style(", 'main file enqueues assets' );
 ao_test_contains( $main, "ANYOAUTH_STARTER_DASHBOARD_URL . 'assets/css/dashboard.css'", 'dashboard.css is enqueued' );
-ao_test_contains( $main, "add_action( 'wp_enqueue_scripts', 'anyoauth_starter_enqueue_assets' )", 'asset enqueue hooked on wp_enqueue_scripts' );
+ao_test_contains( $main, "add_action( 'wp_enqueue_scripts', 'anyoauth_starter_dashboard_enqueue_assets' )", 'asset enqueue hooked on wp_enqueue_scripts' );
 ao_test_contains( $main, "shortcode_exists( 'anyoauth_login' )", 'admin notice detects the AnyOAuth Login shortcode' );
 ao_test_contains( $main, "add_action( 'admin_notices', 'anyoauth_starter_missing_login_notice' )", 'missing-login admin notice hooked' );
 ao_test_contains( $main, 'https://anyoauth.com/docs/', 'admin notice links to AnyOAuth docs' );

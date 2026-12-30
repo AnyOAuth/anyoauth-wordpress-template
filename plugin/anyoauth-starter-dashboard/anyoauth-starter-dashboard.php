@@ -116,7 +116,7 @@ add_action( 'admin_post_anyoauth_key_delete', 'anyoauth_starter_handle_key_delet
 /**
  * Enqueue the dashboard stylesheet on the front end.
  */
-function anyoauth_starter_enqueue_assets(): void {
+function anyoauth_starter_dashboard_enqueue_assets(): void {
 	wp_enqueue_style(
 		'anyoauth-starter-dashboard',
 		ANYOAUTH_STARTER_DASHBOARD_URL . 'assets/css/dashboard.css',
@@ -124,7 +124,7 @@ function anyoauth_starter_enqueue_assets(): void {
 		ANYOAUTH_STARTER_DASHBOARD_VERSION
 	);
 }
-add_action( 'wp_enqueue_scripts', 'anyoauth_starter_enqueue_assets' );
+add_action( 'wp_enqueue_scripts', 'anyoauth_starter_dashboard_enqueue_assets' );
 
 /**
  * Admin notice when the AnyOAuth Login plugin is not active.

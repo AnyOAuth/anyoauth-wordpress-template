@@ -1,6 +1,7 @@
 # AnyOAuth WordPress template
 
 Repository: <https://github.com/AnyOAuth/anyoauth-wordpress-template>
+Hosted demo: <https://wordpress-demo.anyoauth.com>
 
 A WordPress starter package with **real accounts**: a block theme plus a companion dashboard plugin,
 both wired to [AnyOAuth](https://anyoauth.com) sign-in through the existing **AnyOAuth Login**
@@ -119,6 +120,17 @@ and a free AnyOAuth project.
 6. **Try it.** Open `/login/` (or the site root, which shows the landing page with sign-in buttons).
    Continue with Google, GitHub or email. After the callback, the `anyoauth_login_redirect` filter
    sends users who signed in through AnyOAuth to `/dashboard/` when the dashboard page exists.
+
+### Hosted demo
+
+The hosted demo runs at <https://wordpress-demo.anyoauth.com> on a private VPS origin
+(`wordpress.46.225.156.49.sslip.io`) with PHP 8.5, MariaDB and Caddy, fronted by a Cloudflare
+Worker reverse proxy (`demo/cloudflare-proxy.mjs`, `demo/wrangler.demo.jsonc`) on the
+`wordpress-demo.anyoauth.com` custom domain. The demo AnyOAuth project is
+`prj_wordpress_template_demo` with callback
+`https://wordpress-demo.anyoauth.com/wp-admin/admin-post.php?action=anyoauth_callback`.
+It has `blog_public=0` (noindex), `DISALLOW_FILE_EDIT` and `DISALLOW_FILE_MODS` enabled; the
+WordPress admin password stays server-side and is not shared.
 
 ### Local HTTPS note
 
